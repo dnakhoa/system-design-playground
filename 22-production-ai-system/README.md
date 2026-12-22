@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 21 | AI Evaluation and Quality | [../21-ai-evaluation/](../21-ai-evaluation/) |
-| **Module 22** | **Production AI System Architecture** | **(current)** |
-| Module 23 | Design Case — Search Autocomplete and Proximity Search | [../23-case-search-proximity/](../23-case-search-proximity/) |
+| Module | Title |
+|--------|-------|
+| Module 21 | [AI Evaluation and Quality](../21-ai-evaluation/) |
+| **Module 22** | **Production AI System Architecture** (this page) |
+| Module 23 | [Design Case — Search Autocomplete and Proximity Search](../23-case-search-proximity/) |
 
 ---
 

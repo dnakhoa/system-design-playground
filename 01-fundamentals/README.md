@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Course Home | — | [../README.md](../README.md) |
-| **Module 01** | **System Design Fundamentals** | **(current)** |
-| Module 02 | Databases and Storage | [../02-databases-storage/](../02-databases-storage/) |
+| Module | Title |
+|--------|-------|
+| Course Home | [Course home](../README.md) |
+| **Module 01** | **System Design Fundamentals** (this page) |
+| Module 02 | [Databases and Storage](../02-databases-storage/) |
 
 ---
 

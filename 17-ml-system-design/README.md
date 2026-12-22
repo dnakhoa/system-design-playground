@@ -15,11 +15,11 @@ know that the hard parts are data, features, and evaluation.
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 16 | Incident Response and On-Call | [../16-incident-response/](../16-incident-response/) |
-| **Module 17** | **Machine Learning System Design** | **(current)** |
-| Module 18 | LLM Inference Serving | [../18-llm-inference-serving/](../18-llm-inference-serving/) |
+| Module | Title |
+|--------|-------|
+| Module 16 | [Incident Response and On-Call](../16-incident-response/) |
+| **Module 17** | **Machine Learning System Design** (this page) |
+| Module 18 | [LLM Inference Serving](../18-llm-inference-serving/) |
 
 ---
 

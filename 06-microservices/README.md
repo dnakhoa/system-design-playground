@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 05 | Asynchronous Systems and Message Queues | [../05-async-systems/](../05-async-systems/) |
-| **Module 06** | **Microservices Architecture** | **(current)** |
-| Module 07 | Reliability Engineering | [../07-reliability/](../07-reliability/) |
+| Module | Title |
+|--------|-------|
+| Module 05 | [Asynchronous Systems and Message Queues](../05-async-systems/) |
+| **Module 06** | **Microservices Architecture** (this page) |
+| Module 07 | [Reliability Engineering](../07-reliability/) |
 
 ---
 

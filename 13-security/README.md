@@ -8,11 +8,11 @@ Security in system design is about protecting data, services, and users from thr
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 12 | Design Case — Payment System and E-commerce | [../12-case-payment-ecommerce/](../12-case-payment-ecommerce/) |
-| **Module 13** | **Security** | **(current)** |
-| Module 14 | API Design | [../14-api-design/](../14-api-design/) |
+| Module | Title |
+|--------|-------|
+| Module 12 | [Design Case — Payment System and E-commerce](../12-case-payment-ecommerce/) |
+| **Module 13** | **Security** (this page) |
+| Module 14 | [API Design](../14-api-design/) |
 
 ---
 
@@ -426,24 +426,35 @@ Client                                          Server
 
 ## 3. OWASP Top 10
 
-The OWASP Top 10 (2021) represents the most critical web application security risks:
+The OWASP Top 10:2025 lists the most critical web application security risks:
 
 ```
-┌────┬─────────────────────────────────────┬──────────────────────────┐
-│ #  │ Risk                                │ Mitigation Summary       │
-├────┼─────────────────────────────────────┼──────────────────────────┤
-│ A01│ Broken Access Control               │ RBAC, deny by default    │
-│ A02│ Cryptographic Failures              │ Encrypt, use strong alg  │
-│ A03│ Injection                           │ Parameterized queries    │
-│ A04│ Insecure Design                     │ Threat modeling          │
-│ A05│ Security Misconfiguration           │ Hardening, least priv    │
-│ A06│ Vulnerable Components               │ Dependency scanning      │
-│ A07│ Authentication Failures             │ MFA, rate limiting       │
-│ A08│ Software & Data Integrity Failures  │ Signed builds, SRI       │
-│ A09│ Security Logging Failures           │ Centralized logging      │
-│ A10│ Server-Side Request Forgery         │ Validate URLs, allowlist │
-└────┴─────────────────────────────────────┴──────────────────────────┘
+┌────┬──────────────────────────────────────┬──────────────────────────┐
+│ #  │ Risk                                 │ Mitigation Summary       │
+├────┼──────────────────────────────────────┼──────────────────────────┤
+│ A01│ Broken Access Control (incl. SSRF)   │ RBAC, deny by default    │
+│ A02│ Security Misconfiguration            │ Hardening, least priv    │
+│ A03│ Software Supply Chain Failures       │ Pin, scan, verify deps   │
+│ A04│ Cryptographic Failures               │ Encrypt, use strong alg  │
+│ A05│ Injection                            │ Parameterized queries    │
+│ A06│ Insecure Design                      │ Threat modeling          │
+│ A07│ Authentication Failures              │ MFA, rate limiting       │
+│ A08│ Software or Data Integrity Failures  │ Signed builds, SRI       │
+│ A09│ Logging and Alerting Failures        │ Central logs that alert  │
+│ A10│ Mishandling of Exceptional Conditions│ Fail closed, test errors │
+└────┴──────────────────────────────────────┴──────────────────────────┘
 ```
+
+**What changed from the 2021 list**, since older material still teaches it:
+
+- **Supply chain failures (A03)** replaced "Vulnerable and Outdated Components".
+  The risk is no longer only an old library: it covers the build system,
+  the registry and every transitive dependency.
+- **Mishandling of exceptional conditions (A10)** is new. Code that fails open
+  when an error is thrown is the typical case.
+- **Server-side request forgery** lost its own entry and moved into broken
+  access control (A01).
+- **Security misconfiguration** rose from fifth to second.
 
 ### Injection Prevention Example
 
@@ -938,7 +949,7 @@ class SecureFileService:
 ### Official Documentation
 - [OAuth 2.0 RFC 6749](https://datatracker.ietf.org/doc/html/rfc6749) - OAuth 2.0 authorization framework
 - [JWT RFC 7519](https://datatracker.ietf.org/doc/html/rfc7519) - JSON Web Token specification
-- [OWASP Top 10 2021](https://owasp.org/Top10/) - Web application security risks
+- [OWASP Top 10:2025](https://owasp.org/Top10/2025/) - Web application security risks
 - [NIST SP 800-57](https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final) - Key management recommendations
 
 ### Books & Courses
@@ -948,7 +959,7 @@ class SecureFileService:
 - [Google's Security Best Practices](https://cloud.google.com/docs/security/best-practices)
 
 ### Tools & Libraries
-- [OWASP ZAP](https://www.zaproxy.org/) - Security testing proxy
+- [ZAP](https://www.zaproxy.org/) - Security testing proxy
 - [Bandit](https://bandit.readthedocs.io/) - Python security linter
 - [Semgrep](https://semgrep.dev/) - Static analysis for security
 - [Vault](https://www.vaultproject.io/) - Secrets management by HashiCorp

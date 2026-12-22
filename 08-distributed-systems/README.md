@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 07 | Reliability Engineering | [../07-reliability/](../07-reliability/) |
-| **Module 08** | **Distributed Systems Deep Dive** | **(current)** |
-| Module 09 | Design Case — URL Shortener and Rate Limiter | [../09-case-url-shortener-rate-limiter/](../09-case-url-shortener-rate-limiter/) |
+| Module | Title |
+|--------|-------|
+| Module 07 | [Reliability Engineering](../07-reliability/) |
+| **Module 08** | **Distributed Systems Deep Dive** (this page) |
+| Module 09 | [Design Case — URL Shortener and Rate Limiter](../09-case-url-shortener-rate-limiter/) |
 
 ---
 

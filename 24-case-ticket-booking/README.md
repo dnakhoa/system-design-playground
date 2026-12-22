@@ -8,11 +8,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 23 | Design Case — Search Autocomplete and Proximity Search | [../23-case-search-proximity/](../23-case-search-proximity/) |
-| **Module 24** | **Design Case — Ticket Booking and Reservations** | **(current)** |
-| Module 25 | Design Case — Web Crawler and Notification System | [../25-case-crawler-notifications/](../25-case-crawler-notifications/) |
+| Module | Title |
+|--------|-------|
+| Module 23 | [Design Case — Search Autocomplete and Proximity Search](../23-case-search-proximity/) |
+| **Module 24** | **Design Case — Ticket Booking and Reservations** (this page) |
+| Module 25 | [Design Case — Web Crawler and Notification System](../25-case-crawler-notifications/) |
 
 Like Module 23, this design case extends Modules 09-12 and was added after
 them. It assumes Modules 01-05, and especially

@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 17 | Machine Learning System Design | [../17-ml-system-design/](../17-ml-system-design/) |
-| **Module 18** | **LLM Inference Serving Architecture** | **(current)** |
-| Module 19 | RAG System Architecture at Scale | [../19-rag-at-scale/](../19-rag-at-scale/) |
+| Module | Title |
+|--------|-------|
+| Module 17 | [Machine Learning System Design](../17-ml-system-design/) |
+| **Module 18** | **LLM Inference Serving Architecture** (this page) |
+| Module 19 | [RAG System Architecture at Scale](../19-rag-at-scale/) |
 
 ---
 
@@ -610,13 +610,18 @@ is consistent hashing (Module 04) applied to GPU state.
 |-----------|---------------|----------|-----------|
 | **vLLM** | PagedAttention, continuous batching | General-purpose serving; the default choice | Broadest model support, largest community |
 | **SGLang** | RadixAttention (prefix-tree KV reuse) | Workloads with a large shared system prompt, or structured/multi-turn generation | Biggest wins need prefix overlap; narrower model coverage |
-| **TensorRT-LLM** | Ahead-of-time compiled kernels, full 3D parallelism | Squeezing maximum throughput from NVIDIA hardware | Per-model compilation step; NVIDIA-only; heaviest ops burden |
+| **TensorRT-LLM** | NVIDIA-tuned kernels on a PyTorch runtime, full 3D parallelism | Squeezing maximum throughput from NVIDIA hardware | NVIDIA-only; more to tune and operate |
 | **llama.cpp / GGUF** | Aggressive quantization, CPU and Apple Silicon | Edge, laptops, single-user local inference | Not built for high-concurrency serving |
 
 **How to choose:** start with vLLM. Move to SGLang if your requests share a long
 prefix and you can measure the cache hit rate. Reach for TensorRT-LLM only when
-you have a fixed model, NVIDIA hardware, and throughput matters enough to pay
-the compilation and operational cost.
+you run NVIDIA hardware and throughput matters enough to pay the operational
+cost.
+
+**If you are following an older guide:** Hugging Face's Text Generation Inference
+(TGI) is archived, and its documentation points new deployments to vLLM or SGLang.
+TensorRT-LLM no longer has a separate engine-build step: version 1.3 removed the
+TensorRT backend and `trtllm-build`, leaving PyTorch as the only backend.
 
 > Popularity metrics are deliberately omitted — star counts date a document
 > within months and say nothing about fit. Check the projects' own benchmarks

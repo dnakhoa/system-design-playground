@@ -19,11 +19,11 @@ hour whether a change helped. This module is how that apparatus is designed.
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 20 | Agent System Architecture | [../20-agent-architecture/](../20-agent-architecture/) |
-| **Module 21** | **AI Evaluation and Quality** | **(current)** |
-| Module 22 | Production AI System Architecture | [../22-production-ai-system/](../22-production-ai-system/) |
+| Module | Title |
+|--------|-------|
+| Module 20 | [Agent System Architecture](../20-agent-architecture/) |
+| **Module 21** | **AI Evaluation and Quality** (this page) |
+| Module 22 | [Production AI System Architecture](../22-production-ai-system/) |
 
 ---
 

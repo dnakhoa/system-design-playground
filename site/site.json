@@ -1,0 +1,221 @@
+{
+  "title": "System Design: From Fundamentals to LLM AI Systems",
+  "description": "A free, self-paced system design course in 26 written modules, from capacity estimates, databases and caching to LLM serving, RAG and agents.",
+  "author": "Ngoc Anh Khoa Doan",
+  "author_url": "https://github.com/dnakhoa",
+  "repo": "dnakhoa/system-design-playground",
+  "base_url": "https://dnakhoa.github.io/system-design-playground/",
+  "goatcounter": "everything-data-structures",
+  "must_list": [
+    "[0-9][0-9]-*/README.md"
+  ],
+  "sections": [
+    {
+      "pages": [
+        {
+          "src": "README.md",
+          "nav": "Course home",
+          "title": "System Design Course: Fundamentals to LLM Systems (Free)",
+          "description": "A free system design course in 26 written modules, from capacity estimates and caching to RAG and LLM serving, with trade-off tables and worked exercises."
+        }
+      ]
+    },
+    {
+      "name": "Foundations",
+      "pages": [
+        {
+          "src": "01-fundamentals/README.md",
+          "nav": "1. System Design Fundamentals",
+          "title": "System Design Fundamentals: Estimation, CAP, 9-Step Method",
+          "description": "Learn back-of-the-envelope estimation, the CAP theorem, consistency models and a 9-step framework for any system design question, worked on a URL shortener."
+        },
+        {
+          "src": "02-databases-storage/README.md",
+          "nav": "2. Databases and Storage",
+          "title": "SQL vs NoSQL, Indexing, Sharding and Replication Explained",
+          "description": "How to choose a database: SQL vs NoSQL, B-tree vs LSM-tree, sharding, replication, isolation levels and columnar storage, with Instagram's data layer."
+        },
+        {
+          "src": "03-caching/README.md",
+          "nav": "3. Caching Strategies",
+          "title": "Caching Strategies: Cache-Aside, Redis, CDN, Invalidation",
+          "description": "Cache patterns compared, Redis architecture, CDN caching, invalidation, cache stampedes and hot keys, plus when not to cache at all. With exercises."
+        },
+        {
+          "src": "04-load-balancing/README.md",
+          "nav": "4. Load Balancing",
+          "title": "Load Balancing: L4 vs L7, Algorithms, Rate Limiting",
+          "description": "Load balancing algorithms, L4 vs L7, DNS-based balancing, rate limiting, autoscaling, API gateways and service meshes, with trade-offs for each."
+        }
+      ]
+    },
+    {
+      "name": "Intermediate",
+      "pages": [
+        {
+          "src": "05-async-systems/README.md",
+          "nav": "5. Async Systems and Queues",
+          "title": "Message Queues, Kafka, Event Sourcing and the Outbox Pattern",
+          "description": "Kafka in depth, message queue comparison, CQRS, delivery guarantees, the dual-write problem, outbox and CDC, stream processing and dead letter queues."
+        },
+        {
+          "src": "06-microservices/README.md",
+          "nav": "6. Microservices",
+          "title": "Microservices Architecture: Sagas, Discovery, Safe Rollouts",
+          "description": "Monolith vs microservices, domain-driven decomposition, the saga pattern, service discovery, API versioning and how to deploy schema changes safely."
+        },
+        {
+          "src": "07-reliability/README.md",
+          "nav": "7. Reliability Engineering",
+          "title": "Reliability Engineering: Circuit Breakers, Retries, SLOs",
+          "description": "Circuit breakers, retry and timeout design, load shedding, disaster recovery, error budgets and chaos engineering, with the trade-offs behind each choice."
+        },
+        {
+          "src": "08-distributed-systems/README.md",
+          "nav": "8. Distributed Systems",
+          "title": "Distributed Systems: Consensus, Clocks, CRDTs, Dynamo",
+          "description": "Consensus, leader election, failure detection, logical clocks, distributed transactions, CRDTs, and how to build a Dynamo-style key-value store."
+        }
+      ]
+    },
+    {
+      "name": "Design cases",
+      "pages": [
+        {
+          "src": "09-case-url-shortener-rate-limiter/README.md",
+          "nav": "9. URL Shortener, Rate Limiter",
+          "title": "Design a URL Shortener and a Rate Limiter: Full Walkthrough",
+          "description": "Two classic system design interview questions worked end to end: a URL shortener and a distributed rate limiter, from requirements to trade-offs."
+        },
+        {
+          "src": "10-case-chat-newsfeed/README.md",
+          "nav": "10. Chat System, News Feed",
+          "title": "Design a Chat System and a News Feed: Full Walkthrough",
+          "description": "Design a WhatsApp-style chat system and a Twitter or Instagram news feed, from requirements and estimates to the architecture and its trade-offs."
+        },
+        {
+          "src": "11-case-storage-streaming/README.md",
+          "nav": "11. File Storage, Video Streaming",
+          "title": "Design Dropbox and YouTube: File Sync and Video Streaming",
+          "description": "Design distributed file storage like Dropbox and video streaming like YouTube, with the sync protocol, large uploads and streaming covered in depth."
+        },
+        {
+          "src": "12-case-payment-ecommerce/README.md",
+          "nav": "12. Payments, E-commerce",
+          "title": "Design a Payment System and an E-commerce Platform",
+          "description": "Two system design interview cases worked end to end: a payment system that must not charge twice, and an e-commerce platform. With exercises."
+        },
+        {
+          "src": "23-case-search-proximity/README.md",
+          "nav": "23. Autocomplete, Proximity Search",
+          "title": "Design Search Autocomplete, Full-Text and Proximity Search",
+          "description": "Design search autocomplete, full-text search on an inverted index, and a find-places-near-me proximity service, worked through with the trade-offs."
+        },
+        {
+          "src": "24-case-ticket-booking/README.md",
+          "nav": "24. Ticket Booking",
+          "title": "Design Ticketmaster: Seat Holds, Double Booking, Queues",
+          "description": "Design a ticket booking system: seat states and holds, preventing double booking, a virtual waiting room for flash crowds, and payment on expiring holds."
+        },
+        {
+          "src": "25-case-crawler-notifications/README.md",
+          "nav": "25. Web Crawler, Notifications",
+          "title": "Design a Web Crawler and a Notification System",
+          "description": "Two system design interview cases worked end to end: a web crawler and a notification system, from requirements and estimates to the trade-offs."
+        },
+        {
+          "src": "26-case-message-queue-metrics/README.md",
+          "nav": "26. Message Queue, Metrics",
+          "title": "Design a Message Queue and a Metrics Monitoring System",
+          "description": "Design a distributed message queue like Kafka and a metrics monitoring system like Prometheus, from requirements to architecture and trade-offs."
+        }
+      ]
+    },
+    {
+      "name": "Operating in production",
+      "pages": [
+        {
+          "src": "13-security/README.md",
+          "nav": "13. Security",
+          "title": "System Design Security: Auth, Encryption, OWASP Top 10",
+          "description": "Authentication and authorization, encryption, the OWASP Top 10, API security and secrets management for system designers, with a Stripe case study."
+        },
+        {
+          "src": "14-api-design/README.md",
+          "nav": "14. API Design",
+          "title": "API Design: REST vs gRPC vs GraphQL, Versioning, Errors",
+          "description": "REST, gRPC and GraphQL compared, plus API versioning, error handling, rate limiting and what Stripe's API design gets right. With exercises."
+        },
+        {
+          "src": "15-observability/README.md",
+          "nav": "15. Observability",
+          "title": "Observability: Metrics, Logs, Tracing and Cost Control",
+          "description": "How metrics, logs and distributed traces work together, how to correlate them, and how to control what observability costs. With Google's Dapper."
+        },
+        {
+          "src": "16-incident-response/README.md",
+          "nav": "16. Incident Response",
+          "title": "Incident Response and On-Call: Alerts, Runbooks, Postmortems",
+          "description": "Alerts worth a page, dashboards, runbooks, severity levels, incident command, sustainable on-call and blameless postmortems, with a worked incident."
+        }
+      ]
+    },
+    {
+      "name": "Machine learning systems",
+      "pages": [
+        {
+          "src": "17-ml-system-design/README.md",
+          "nav": "17. ML System Design",
+          "title": "Machine Learning System Design: Features, Ranking, Drift",
+          "description": "A framework for ML system design interviews: objectives, labels, feature stores, retrieval and ranking, serving latency, evaluation, drift and retraining."
+        }
+      ]
+    },
+    {
+      "name": "LLM systems",
+      "pages": [
+        {
+          "src": "18-llm-inference-serving/README.md",
+          "nav": "18. LLM Inference Serving",
+          "title": "LLM Inference Serving: KV Cache, Batching, Quantization",
+          "description": "How LLM serving works at scale: KV cache management, continuous batching, prefill/decode disaggregation, quantization and speculative decoding."
+        },
+        {
+          "src": "19-rag-at-scale/README.md",
+          "nav": "19. RAG at Scale",
+          "title": "RAG Architecture at Scale: Vector Databases, Hybrid Search",
+          "description": "Design a production RAG system: ingestion, choosing a vector database, two-stage retrieval, hybrid search, reranking and evaluation. With exercises."
+        },
+        {
+          "src": "20-agent-architecture/README.md",
+          "nav": "20. Agent Architecture",
+          "title": "AI Agent Architecture: Harness, Tools, MCP, Multi-Agent",
+          "description": "How to architect AI agents: the harness, ReAct, context engineering, tool design, MCP, A2A, multi-agent orchestration, state and cost control."
+        },
+        {
+          "src": "21-ai-evaluation/README.md",
+          "nav": "21. AI Evaluation",
+          "title": "AI Evaluation: LLM-as-Judge, RAG and Agent Evals",
+          "description": "How to evaluate AI systems: code-based checks, LLM-as-judge, measuring your judge, RAG and agent evals, and evaluation in production. With a case study."
+        },
+        {
+          "src": "22-production-ai-system/README.md",
+          "nav": "22. Production AI Systems",
+          "title": "Production AI Architecture: Routing, Guardrails, Scaling",
+          "description": "End-to-end production AI architecture: model routing, prompt management, guardrails, monitoring, security and scaling from prototype to 100M users."
+        }
+      ]
+    },
+    {
+      "name": "Practice",
+      "pages": [
+        {
+          "src": "flashcards/README.md",
+          "nav": "Flashcards",
+          "title": "System Design Flashcards: 103 Cards with an Anki Deck",
+          "description": "103 free system design flashcards covering estimation, databases, caching, reliability, distributed systems and AI systems, importable into Anki."
+        }
+      ]
+    }
+  ]
+}

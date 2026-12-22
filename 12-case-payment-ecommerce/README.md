@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 11 | Design Case — Distributed File Storage and Video Streaming | [../11-case-storage-streaming/](../11-case-storage-streaming/) |
-| **Module 12** | **Design Case — Payment System and E-commerce** | **(current)** |
-| Module 13 | Security | [../13-security/](../13-security/) |
+| Module | Title |
+|--------|-------|
+| Module 11 | [Design Case — Distributed File Storage and Video Streaming](../11-case-storage-streaming/) |
+| **Module 12** | **Design Case — Payment System and E-commerce** (this page) |
+| Module 13 | [Security](../13-security/) |
 
 ---
 

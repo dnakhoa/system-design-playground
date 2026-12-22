@@ -7,11 +7,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 25 | Design Case — Web Crawler and Notification System | [../25-case-crawler-notifications/](../25-case-crawler-notifications/) |
-| **Module 26** | **Design Case — Distributed Message Queue and Metrics Monitoring System** | **(current)** |
-| — | Course Home | [../README.md](../README.md) |
+| Module | Title |
+|--------|-------|
+| Module 25 | [Design Case — Web Crawler and Notification System](../25-case-crawler-notifications/) |
+| **Module 26** | **Design Case — Distributed Message Queue and Metrics Monitoring System** (this page) |
+| — | [Course Home](../README.md) |
 
 Like Modules 23-25, this design case was added after the main sequence. It
 builds on [Module 05](../05-async-systems/README.md) (how to *use* a log-based
