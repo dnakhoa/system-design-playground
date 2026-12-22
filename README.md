@@ -290,19 +290,19 @@ after Module 12.
 
 ## Complementary Courses
 
-This course pairs with the **[LLM Engineering Course](https://github.com/dnakhoa/llm-engineering-playground)**:
+This course pairs with **[Take One Agent to Production](https://dnakhoa.github.io/agent-to-production/)**, a hands-on course ([repository](https://github.com/dnakhoa/agent-to-production)):
 
-| System Design (This Course) | LLM Engineering |
+| System Design (This Course) | Take One Agent to Production |
 |---------------------------|-----------------|
-| Module 18: LLM Inference Serving | Module 05-06: Deployment & Optimization |
-| Module 19: RAG at Scale | Module 02: RAG Systems |
-| Module 20: Agent Architecture | Module 07: Agentic Workflows |
-| Module 22: Production AI | Module 08-10: LLM Ops, EvalOps, Guardrails |
+| Module 18: LLM Inference Serving | [Deployment](https://dnakhoa.github.io/agent-to-production/appendix/deployment/index.html) and [Optimization](https://dnakhoa.github.io/agent-to-production/appendix/optimization/index.html) |
+| Module 19: RAG at Scale | [RAG systems](https://dnakhoa.github.io/agent-to-production/appendix/rag/index.html) |
+| Module 20: Agent Architecture | [The agent loop](https://dnakhoa.github.io/agent-to-production/spine/01-loop/index.html) and [Agent frameworks](https://dnakhoa.github.io/agent-to-production/appendix/agent-frameworks/index.html) |
+| Module 22: Production AI | [Observability](https://dnakhoa.github.io/agent-to-production/appendix/observability/index.html), [EvalOps](https://dnakhoa.github.io/agent-to-production/appendix/evalops/index.html) and [Guardrails](https://dnakhoa.github.io/agent-to-production/appendix/guardrails/index.html) |
 
 **System Design** teaches you *how to think about architecture*.  
-**LLM Engineering** teaches you *how to build the implementations*.
+**Take One Agent to Production** teaches you *how to build the implementations*.
 
-**Recommended order**: Take LLM Engineering first (build the skills), then System Design (learn to architect at scale). Or take them in parallel — each System Design module links to the relevant LLM Engineering module.
+**Recommended order**: Take the agent course first (build the skills), then System Design (learn to architect at scale). Or take them in parallel, using the table above.
 
 For the structures underneath, **[Everything Data Structures](https://dnakhoa.github.io/everything-data-structures/)** is a free book by the same author. Its [chapter on system design as data structure composition](https://dnakhoa.github.io/everything-data-structures/volume-5/ch29-system-design-as-data-structure-composition.html) covers the ground closest to this course.
 
