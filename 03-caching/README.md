@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 02 | Databases and Storage | [../02-databases-storage/](../02-databases-storage/) |
-| **Module 03** | **Caching Strategies** | **(current)** |
-| Module 04 | Load Balancing and Networking | [../04-load-balancing/](../04-load-balancing/) |
+| Module | Title |
+|--------|-------|
+| Module 02 | [Databases and Storage](../02-databases-storage/) |
+| **Module 03** | **Caching Strategies** (this page) |
+| Module 04 | [Load Balancing and Networking](../04-load-balancing/) |
 
 ---
 

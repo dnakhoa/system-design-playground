@@ -14,11 +14,11 @@ this?"*
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 15 | Observability | [../15-observability/](../15-observability/) |
-| **Module 16** | **Incident Response and On-Call** | **(current)** |
-| Module 17 | Machine Learning System Design | [../17-ml-system-design/](../17-ml-system-design/) |
+| Module | Title |
+|--------|-------|
+| Module 15 | [Observability](../15-observability/) |
+| **Module 16** | **Incident Response and On-Call** (this page) |
+| Module 17 | [Machine Learning System Design](../17-ml-system-design/) |
 
 ---
 

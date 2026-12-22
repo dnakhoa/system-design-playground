@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 03 | Caching Strategies | [../03-caching/](../03-caching/) |
-| **Module 04** | **Load Balancing and Networking** | **(current)** |
-| Module 05 | Asynchronous Systems and Message Queues | [../05-async-systems/](../05-async-systems/) |
+| Module | Title |
+|--------|-------|
+| Module 03 | [Caching Strategies](../03-caching/) |
+| **Module 04** | **Load Balancing and Networking** (this page) |
+| Module 05 | [Asynchronous Systems and Message Queues](../05-async-systems/) |
 
 ---
 

@@ -14,11 +14,11 @@ and a postmortem.
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 14 | API Design | [../14-api-design/](../14-api-design/) |
-| **Module 15** | **Observability** | **(current)** |
-| Module 16 | Incident Response and On-Call | [../16-incident-response/](../16-incident-response/) |
+| Module | Title |
+|--------|-------|
+| Module 14 | [API Design](../14-api-design/) |
+| **Module 15** | **Observability** (this page) |
+| Module 16 | [Incident Response and On-Call](../16-incident-response/) |
 
 ---
 

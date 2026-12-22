@@ -10,6 +10,8 @@ estimate" and ends at "how would you architect an LLM agent platform for a
 hundred million users" — and it explains the reasoning at every step, not just
 the conclusions.
 
+**Read it as a website, with search: [dnakhoa.github.io/system-design-playground](https://dnakhoa.github.io/system-design-playground/)**
+
 **New here? [Start with Module 01](01-fundamentals/README.md).** It takes about
 two hours and teaches the framework every later module assumes.
 
@@ -580,6 +582,11 @@ It checks seven things that are easy to break and hard to spot in review:
 
 The same check runs automatically on every pull request, so a failing
 check on your PR means the linter found something — run it locally to see what.
+
+The website is built from these same files by `python3 site/build.py`, which needs
+[mdBook](https://rust-lang.github.io/mdBook/) and fails on any dead link. A new
+module also needs a title and description in `site/site.json`. The site counts visits
+with [GoatCounter](https://www.goatcounter.com/), which sets no cookies.
 
 Corrections to technical claims are especially welcome — please include a
 primary source (paper, spec, or vendor docs) rather than a blog summary.

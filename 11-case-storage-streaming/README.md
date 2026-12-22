@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 10 | Design Case — Chat System and News Feed | [../10-case-chat-newsfeed/](../10-case-chat-newsfeed/) |
-| **Module 11** | **Design Case — Distributed File Storage and Video Streaming** | **(current)** |
-| Module 12 | Design Case — Payment System and E-commerce | [../12-case-payment-ecommerce/](../12-case-payment-ecommerce/) |
+| Module | Title |
+|--------|-------|
+| Module 10 | [Design Case — Chat System and News Feed](../10-case-chat-newsfeed/) |
+| **Module 11** | **Design Case — Distributed File Storage and Video Streaming** (this page) |
+| Module 12 | [Design Case — Payment System and E-commerce](../12-case-payment-ecommerce/) |
 
 ---
 

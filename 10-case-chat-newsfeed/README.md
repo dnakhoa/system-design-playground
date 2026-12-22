@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 09 | Design Case — URL Shortener and Rate Limiter | [../09-case-url-shortener-rate-limiter/](../09-case-url-shortener-rate-limiter/) |
-| **Module 10** | **Design Case — Chat System and News Feed** | **(current)** |
-| Module 11 | Design Case — Distributed File Storage and Video Streaming | [../11-case-storage-streaming/](../11-case-storage-streaming/) |
+| Module | Title |
+|--------|-------|
+| Module 09 | [Design Case — URL Shortener and Rate Limiter](../09-case-url-shortener-rate-limiter/) |
+| **Module 10** | **Design Case — Chat System and News Feed** (this page) |
+| Module 11 | [Design Case — Distributed File Storage and Video Streaming](../11-case-storage-streaming/) |
 
 ---
 

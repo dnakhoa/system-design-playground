@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 18 | LLM Inference Serving Architecture | [../18-llm-inference-serving/](../18-llm-inference-serving/) |
-| **Module 19** | **RAG System Architecture at Scale** | **(current)** |
-| Module 20 | Agent System Architecture | [../20-agent-architecture/](../20-agent-architecture/) |
+| Module | Title |
+|--------|-------|
+| Module 18 | [LLM Inference Serving Architecture](../18-llm-inference-serving/) |
+| **Module 19** | **RAG System Architecture at Scale** (this page) |
+| Module 20 | [Agent System Architecture](../20-agent-architecture/) |
 
 ---
 

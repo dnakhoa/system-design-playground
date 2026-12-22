@@ -9,3 +9,7 @@ __pycache__/
 *.swp
 .DS_Store
 Thumbs.db
+
+# Website build
+_site/
+_site_src/

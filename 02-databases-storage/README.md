@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 01 | System Design Fundamentals | [../01-fundamentals/](../01-fundamentals/) |
-| **Module 02** | **Databases and Storage** | **(current)** |
-| Module 03 | Caching Strategies | [../03-caching/](../03-caching/) |
+| Module | Title |
+|--------|-------|
+| Module 01 | [System Design Fundamentals](../01-fundamentals/) |
+| **Module 02** | **Databases and Storage** (this page) |
+| Module 03 | [Caching Strategies](../03-caching/) |
 
 ---
 

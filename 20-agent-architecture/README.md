@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 19 | RAG System Architecture at Scale | [../19-rag-at-scale/](../19-rag-at-scale/) |
-| **Module 20** | **Agent System Architecture** | **(current)** |
-| Module 21 | AI Evaluation and Quality | [../21-ai-evaluation/](../21-ai-evaluation/) |
+| Module | Title |
+|--------|-------|
+| Module 19 | [RAG System Architecture at Scale](../19-rag-at-scale/) |
+| **Module 20** | **Agent System Architecture** (this page) |
+| Module 21 | [AI Evaluation and Quality](../21-ai-evaluation/) |
 
 ---
 
@@ -439,8 +439,16 @@ agent can call any MCP-speaking tool server without custom glue code.
 
 MCP servers expose **tools** (callable functions with a JSON schema), **resources**
 (readable data, like files or query results), and **prompts** (reusable templates)
-over a standard transport (stdio for local processes, HTTP+SSE for remote ones).
-The harness discovers what's available at connection time instead of hardcoding it.
+over a standard transport: stdio for local processes, Streamable HTTP for remote
+ones. (The older HTTP+SSE transport is deprecated.) The harness discovers what's
+available at run time instead of hardcoding it.
+
+**MCP became stateless in the 2026-07-28 revision**, which matters for how you
+deploy it. The initialize handshake and session ID are gone; each request carries
+its protocol version and client capabilities. Any replica can now answer any
+request, so a remote server scales behind an ordinary load balancer with no sticky
+sessions. A server that needs state across calls returns a handle, and the model
+passes it back as a normal argument.
 
 Adoption has been fast: MCP shipped from Anthropic in November 2024, crossed
 100,000 monthly SDK downloads within weeks, and reached 97 million monthly SDK
@@ -607,11 +615,11 @@ weren't built on the same SDK.
 |---|---|---|
 | **Connects** | Agent ↔ tool | Agent ↔ agent |
 | **Direction** | One-way invoke-and-return | Peer-to-peer, long-running |
-| **Discovery** | Tool schema at connection time | "Agent Card" describing capabilities |
+| **Discovery** | Tool schemas, listed at run time | "Agent Card" describing capabilities |
 | **Shape of a call** | Function call with typed args | Task with a lifecycle (submitted → working → completed) |
 
-A2A reached v1.0 in April 2026 under Linux Foundation governance (originated at
-Google), with 150+ adopting organizations at launch, including Salesforce,
+A2A reached v1.0 in March 2026 and joined MCP in the Agentic AI Foundation that
+August. It originated at Google and has 150+ adopting organizations, including Salesforce,
 PayPal, Atlassian, and several large consultancies. The orchestration patterns
 above (supervisor, swarm, pipeline) describe the *logical* topology; A2A is one
 *wire-level* way to implement the messages between agents when they don't share

@@ -7,11 +7,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 22 | Production AI System Architecture | [../22-production-ai-system/](../22-production-ai-system/) |
-| **Module 23** | **Design Case — Search Autocomplete and Proximity Search** | **(current)** |
-| Module 24 | Design Case — Ticket Booking and Reservations | [../24-case-ticket-booking/](../24-case-ticket-booking/) |
+| Module | Title |
+|--------|-------|
+| Module 22 | [Production AI System Architecture](../22-production-ai-system/) |
+| **Module 23** | **Design Case — Search Autocomplete and Proximity Search** (this page) |
+| Module 24 | [Design Case — Ticket Booking and Reservations](../24-case-ticket-booking/) |
 
 This module extends the design cases in Modules 09-12. It sits at the end
 of the course only because it was added after the others; it assumes

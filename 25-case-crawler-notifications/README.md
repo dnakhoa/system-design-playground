@@ -7,11 +7,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 24 | Design Case — Ticket Booking and Reservations | [../24-case-ticket-booking/](../24-case-ticket-booking/) |
-| **Module 25** | **Design Case — Web Crawler and Notification System** | **(current)** |
-| Module 26 | Design Case — Distributed Message Queue and Metrics Monitoring System | [../26-case-message-queue-metrics/](../26-case-message-queue-metrics/) |
+| Module | Title |
+|--------|-------|
+| Module 24 | [Design Case — Ticket Booking and Reservations](../24-case-ticket-booking/) |
+| **Module 25** | **Design Case — Web Crawler and Notification System** (this page) |
+| Module 26 | [Design Case — Distributed Message Queue and Metrics Monitoring System](../26-case-message-queue-metrics/) |
 
 Like Modules 23-24, this design case extends Modules 09-12 and was added
 after them. It assumes Modules 01-05; the

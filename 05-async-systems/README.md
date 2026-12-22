@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 04 | Load Balancing and Networking | [../04-load-balancing/](../04-load-balancing/) |
-| **Module 05** | **Asynchronous Systems and Message Queues** | **(current)** |
-| Module 06 | Microservices Architecture | [../06-microservices/](../06-microservices/) |
+| Module | Title |
+|--------|-------|
+| Module 04 | [Load Balancing and Networking](../04-load-balancing/) |
+| **Module 05** | **Asynchronous Systems and Message Queues** (this page) |
+| Module 06 | [Microservices Architecture](../06-microservices/) |
 
 ---
 

@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 06 | Microservices Architecture | [../06-microservices/](../06-microservices/) |
-| **Module 07** | **Reliability Engineering** | **(current)** |
-| Module 08 | Distributed Systems Deep Dive | [../08-distributed-systems/](../08-distributed-systems/) |
+| Module | Title |
+|--------|-------|
+| Module 06 | [Microservices Architecture](../06-microservices/) |
+| **Module 07** | **Reliability Engineering** (this page) |
+| Module 08 | [Distributed Systems Deep Dive](../08-distributed-systems/) |
 
 ---
 

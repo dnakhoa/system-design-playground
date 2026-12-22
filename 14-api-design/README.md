@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 13 | Security | [../13-security/](../13-security/) |
-| **Module 14** | **API Design** | **(current)** |
-| Module 15 | Observability | [../15-observability/](../15-observability/) |
+| Module | Title |
+|--------|-------|
+| Module 13 | [Security](../13-security/) |
+| **Module 14** | **API Design** (this page) |
+| Module 15 | [Observability](../15-observability/) |
 
 ---
 

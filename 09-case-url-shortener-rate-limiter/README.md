@@ -4,11 +4,11 @@
 
 ## Navigation
 
-| Module | Title | Link |
-|--------|-------|------|
-| Module 08 | Distributed Systems Deep Dive | [../08-distributed-systems/](../08-distributed-systems/) |
-| **Module 09** | **Design Case — URL Shortener and Rate Limiter** | **(current)** |
-| Module 10 | Design Case — Chat System and News Feed | [../10-case-chat-newsfeed/](../10-case-chat-newsfeed/) |
+| Module | Title |
+|--------|-------|
+| Module 08 | [Distributed Systems Deep Dive](../08-distributed-systems/) |
+| **Module 09** | **Design Case — URL Shortener and Rate Limiter** (this page) |
+| Module 10 | [Design Case — Chat System and News Feed](../10-case-chat-newsfeed/) |
 
 ---
 
