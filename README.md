@@ -302,6 +302,8 @@ This course pairs with the **[LLM Engineering Course](https://github.com/dnakhoa
 
 **Recommended order**: Take LLM Engineering first (build the skills), then System Design (learn to architect at scale). Or take them in parallel — each System Design module links to the relevant LLM Engineering module.
 
+For the structures underneath, **[Everything Data Structures](https://dnakhoa.github.io/everything-data-structures/)** is a free book by the same author. Its [chapter on system design as data structure composition](https://dnakhoa.github.io/everything-data-structures/volume-5/ch29-system-design-as-data-structure-composition.html) covers the ground closest to this course.
+
 ---
 
 ## Preparing for an interview specifically
